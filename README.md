@@ -100,17 +100,7 @@ An Agentic AI platform that securely connects to CRM, ERP, and support data to d
 
 ---
 
-## 💼 Experience
 
-**Junior Data Engineer**  Thangamalar & Co, Chennai *(Jun 2023 – Jul 2024)*
-- Built curated reporting datasets on milling output, inventory, and sales, replacing a manual Excel process.
-- Introduced **Apache Airflow** to automate daily ETL jobs and containerized Python workflows with **Docker**.
-
-**Data Analyst Intern**  Cloud Gramam, Bangalore *(Jan 2023 – Jun 2023)*
-- Cleaned web and social media datasets with Excel and SQL for marketing reporting.
-- Built **Power BI** dashboards and reusable templates, turning manual weekly reports into a repeatable workflow.
-
----
 
 ## 📜 Certifications
 
