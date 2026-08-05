@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I'm Dhanush Aravind 👋</h1>
 
-<h3 align="center">AI & Data Engineer | Building intelligent data systems with LLMs, Agents & Lakehouses</h3>
+<h3 align="center">Aspiring AI Developer & Data Engineer | Building Automated intelligent data systems with LLMs, Agents & Lakehouses</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/dhanush-aravind"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
