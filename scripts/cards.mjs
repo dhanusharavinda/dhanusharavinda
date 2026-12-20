@@ -73,7 +73,7 @@ const bio = [
 const contact = [
   ['Email', 'dhanusharavind.a.997@gmail.com'],
   ['LinkedIn', 'in/dhanush-aravind'],
-  ['Portfolio', 'portlyfolio.site/dhanusharavinda'],
+  ['Portfolio', 'dhanushportfolio.com'],
 ];
 
 export function profileCard(stats, mobile = false) {

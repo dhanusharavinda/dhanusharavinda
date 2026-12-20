@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portlyfolio.site/dhanusharavinda"><strong>Portfolio</strong></a>
+  <a href="https://dhanushportfolio.com"><strong>Portfolio</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/dhanush-aravind/">LinkedIn</a>
   &nbsp;·&nbsp;
