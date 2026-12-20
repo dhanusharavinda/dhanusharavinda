@@ -1,0 +1,15 @@
+query Profile($after: String) {
+  user(login: "dhanusharavinda") {
+    followers { totalCount }
+    repositories(first: 100, after: $after, privacy: PUBLIC, ownerAffiliations: OWNER) {
+      totalCount
+      nodes { isFork stargazerCount }
+      pageInfo { hasNextPage endCursor }
+    }
+    contributionsCollection {
+      contributionCalendar {
+        weeks { contributionDays { date contributionCount } }
+      }
+    }
+  }
+}
