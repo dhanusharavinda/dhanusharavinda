@@ -108,7 +108,7 @@
 <text x="22" y="791" fill="#a6adc8" font-size="17" text-anchor="start">·</text>
 <text x="36" y="791" fill="#cdd6f4" font-size="17" text-anchor="start" font-weight="bold">Contributions:</text>
 <path d="M189 788 H343" stroke="#626582" stroke-width="2" stroke-dasharray="2 6"/>
-<text x="502" y="791" fill="#89b4fa" font-size="17" text-anchor="end" textLength="150" lengthAdjust="spacingAndGlyphs">458 in 365 days</text>
+<text x="502" y="791" fill="#89b4fa" font-size="17" text-anchor="end" textLength="150" lengthAdjust="spacingAndGlyphs">456 in 365 days</text>
 <rect x="36" y="809" width="24" height="13" fill="#585b70"/>
 <rect x="60" y="809" width="24" height="13" fill="#f38ba8"/>
 <rect x="84" y="809" width="24" height="13" fill="#a6e3a1"/>
