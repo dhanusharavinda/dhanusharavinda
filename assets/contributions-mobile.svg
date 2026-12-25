@@ -18,7 +18,7 @@
 <text x="130" y="90" fill="#cdd6f4" font-size="26" text-anchor="start">28</text>
 <text x="130" y="111" fill="#cdd6f4" font-size="14" text-anchor="start">Best day</text>
 <rect x="214" y="68" width="5" height="44" fill="url(#dots)"/>
-<text x="226" y="90" fill="#cdd6f4" font-size="26" text-anchor="start">3.0</text>
+<text x="226" y="90" fill="#cdd6f4" font-size="26" text-anchor="start">2.9</text>
 <text x="226" y="111" fill="#cdd6f4" font-size="14" text-anchor="start">Avg/day</text>
 <rect x="310" y="68" width="5" height="44" fill="url(#dots)"/>
 <text x="322" y="90" fill="#cdd6f4" font-size="26" text-anchor="start">10</text>
@@ -62,10 +62,10 @@
 <rect x="363.5" y="295" width="3" height="3" fill="#7b7f9e"/>
 <rect x="377.5" y="295" width="3" height="3" fill="#7b7f9e"/>
 <rect x="392.5" y="295" width="3" height="3" fill="#7b7f9e"/>
-<text x="394" y="277" fill="#94e2d5" font-size="14" text-anchor="middle" font-weight="bold">Today</text>
-<path d="M389 284 h10 l-5 7z" fill="#94e2d5"/>
-<text x="394" y="323" fill="#94e2d5" font-size="14" text-anchor="middle" font-weight="bold">24</text>
-<rect x="406.5" y="295" width="3" height="3" fill="#484b64"/>
+<rect x="406.5" y="295" width="3" height="3" fill="#7b7f9e"/>
+<text x="408" y="277" fill="#94e2d5" font-size="14" text-anchor="middle" font-weight="bold">Today</text>
+<path d="M403 284 h10 l-5 7z" fill="#94e2d5"/>
+<text x="408" y="323" fill="#94e2d5" font-size="14" text-anchor="middle" font-weight="bold">25</text>
 <rect x="421.5" y="295" width="3" height="3" fill="#484b64"/>
 <rect x="435.5" y="295" width="3" height="3" fill="#484b64"/>
 <rect x="449.5" y="295" width="3" height="3" fill="#484b64"/>
