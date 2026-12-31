@@ -69,8 +69,8 @@
 <rect x="449.5" y="295" width="3" height="3" fill="#7b7f9e"/>
 <rect x="464.5" y="295" width="3" height="3" fill="#7b7f9e"/>
 <rect x="478.5" y="295" width="3" height="3" fill="#7b7f9e"/>
+<rect x="493.5" y="295" width="3" height="3" fill="#7b7f9e"/>
 <text x="479.5" y="277" fill="#94e2d5" font-size="14" text-anchor="middle" font-weight="bold">Today</text>
-<path d="M475 284 h10 l-5 7z" fill="#94e2d5"/>
-<text x="480" y="323" fill="#94e2d5" font-size="14" text-anchor="middle" font-weight="bold">30</text>
-<rect x="493.5" y="295" width="3" height="3" fill="#484b64"/>
+<path d="M490 284 h10 l-5 7z" fill="#94e2d5"/>
+<text x="495" y="323" fill="#94e2d5" font-size="14" text-anchor="middle" font-weight="bold">31</text>
 </svg>
