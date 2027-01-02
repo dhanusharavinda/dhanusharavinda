@@ -33,10 +33,11 @@
 <text x="54" y="183" fill="#a6adc8" font-size="13" text-anchor="end">2</text>
 <path d="M64 178 H928" stroke="#38394e" stroke-width="1" stroke-dasharray="3 5"/>
 <rect x="76.5" y="318" width="3" height="3" fill="#7b7f9e"/>
-<text x="86.5" y="300" fill="#94e2d5" font-size="14" text-anchor="middle" font-weight="bold">Today</text>
-<path d="M73 307 h10 l-5 7z" fill="#94e2d5"/>
-<text x="78" y="346" fill="#94e2d5" font-size="14" text-anchor="middle" font-weight="bold">1</text>
-<rect x="104.5" y="318" width="3" height="3" fill="#484b64"/>
+<text x="78" y="346" fill="#a6adc8" font-size="14" text-anchor="middle">1</text>
+<rect x="104.5" y="318" width="3" height="3" fill="#7b7f9e"/>
+<text x="106" y="300" fill="#94e2d5" font-size="14" text-anchor="middle" font-weight="bold">Today</text>
+<path d="M101 307 h10 l-5 7z" fill="#94e2d5"/>
+<text x="106" y="346" fill="#94e2d5" font-size="14" text-anchor="middle" font-weight="bold">2</text>
 <rect x="132.5" y="318" width="3" height="3" fill="#484b64"/>
 <rect x="160.5" y="318" width="3" height="3" fill="#484b64"/>
 <rect x="187.5" y="318" width="3" height="3" fill="#484b64"/>

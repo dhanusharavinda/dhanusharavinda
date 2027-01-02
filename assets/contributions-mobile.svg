@@ -33,10 +33,10 @@
 <text x="44" y="183" fill="#a6adc8" font-size="13" text-anchor="end">2</text>
 <path d="M54 178 H502" stroke="#38394e" stroke-width="1" stroke-dasharray="3 5"/>
 <rect x="59.5" y="295" width="3" height="3" fill="#7b7f9e"/>
+<rect x="74.5" y="295" width="3" height="3" fill="#7b7f9e"/>
 <text x="76.5" y="277" fill="#94e2d5" font-size="14" text-anchor="middle" font-weight="bold">Today</text>
-<path d="M56 284 h10 l-5 7z" fill="#94e2d5"/>
-<text x="61" y="323" fill="#94e2d5" font-size="14" text-anchor="middle" font-weight="bold">1</text>
-<rect x="74.5" y="295" width="3" height="3" fill="#484b64"/>
+<path d="M71 284 h10 l-5 7z" fill="#94e2d5"/>
+<text x="76" y="323" fill="#94e2d5" font-size="14" text-anchor="middle" font-weight="bold">2</text>
 <rect x="88.5" y="295" width="3" height="3" fill="#484b64"/>
 <rect x="103.5" y="295" width="3" height="3" fill="#484b64"/>
 <rect x="117.5" y="295" width="3" height="3" fill="#484b64"/>
